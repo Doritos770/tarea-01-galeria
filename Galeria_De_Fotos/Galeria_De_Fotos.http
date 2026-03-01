@@ -1,0 +1,6 @@
+@Galeria_De_Fotos_HostAddress = http://localhost:5162
+
+GET {{Galeria_De_Fotos_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
