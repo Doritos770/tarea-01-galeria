@@ -1,18 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "F:\\UNIVERSIDAD\\5TO SEMESTRE\\TECNOLOGIAS WEB 1\\Galeria_De_Fotos\\",
+  "WorkspaceRootPath": "C:\\Users\\doria\\OneDrive\\Escritorio\\ejemplo tec web\\Galeria_Fotos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{802AC4D5-A014-4B10-BEB5-6D1F10F7E5FE}|Galeria_De_Fotos\\Galeria_De_Fotos.csproj|f:\\universidad\\5to semestre\\tecnologias web 1\\galeria_de_fotos\\galeria_de_fotos\\controllers\\fotoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{802AC4D5-A014-4B10-BEB5-6D1F10F7E5FE}|Galeria_De_Fotos\\Galeria_De_Fotos.csproj|solutionrelative:galeria_de_fotos\\controllers\\fotoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42A2C2C5-10AB-858E-76B9-3FB4AF0F39D5}|Galeria_De_Fotos\\Galeria_De_Fotos.csproj|c:\\users\\doria\\onedrive\\escritorio\\ejemplo tec web\\galeria_fotos\\galeria_de_fotos\\controllers\\fotoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42A2C2C5-10AB-858E-76B9-3FB4AF0F39D5}|Galeria_De_Fotos\\Galeria_De_Fotos.csproj|solutionrelative:galeria_de_fotos\\controllers\\fotoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{802AC4D5-A014-4B10-BEB5-6D1F10F7E5FE}|Galeria_De_Fotos\\Galeria_De_Fotos.csproj|f:\\universidad\\5to semestre\\tecnologias web 1\\galeria_de_fotos\\galeria_de_fotos\\models\\fotos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{802AC4D5-A014-4B10-BEB5-6D1F10F7E5FE}|Galeria_De_Fotos\\Galeria_De_Fotos.csproj|solutionrelative:galeria_de_fotos\\models\\fotos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42A2C2C5-10AB-858E-76B9-3FB4AF0F39D5}|Galeria_De_Fotos\\Galeria_De_Fotos.csproj|c:\\users\\doria\\onedrive\\escritorio\\ejemplo tec web\\galeria_fotos\\galeria_de_fotos\\models\\totalrespuesta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42A2C2C5-10AB-858E-76B9-3FB4AF0F39D5}|Galeria_De_Fotos\\Galeria_De_Fotos.csproj|solutionrelative:galeria_de_fotos\\models\\totalrespuesta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{802AC4D5-A014-4B10-BEB5-6D1F10F7E5FE}|Galeria_De_Fotos\\Galeria_De_Fotos.csproj|f:\\universidad\\5to semestre\\tecnologias web 1\\galeria_de_fotos\\galeria_de_fotos\\jsonhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{802AC4D5-A014-4B10-BEB5-6D1F10F7E5FE}|Galeria_De_Fotos\\Galeria_De_Fotos.csproj|solutionrelative:galeria_de_fotos\\jsonhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{42A2C2C5-10AB-858E-76B9-3FB4AF0F39D5}|Galeria_De_Fotos\\Galeria_De_Fotos.csproj|c:\\users\\doria\\onedrive\\escritorio\\ejemplo tec web\\galeria_fotos\\galeria_de_fotos\\models\\fotos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{42A2C2C5-10AB-858E-76B9-3FB4AF0F39D5}|Galeria_De_Fotos\\Galeria_De_Fotos.csproj|solutionrelative:galeria_de_fotos\\models\\fotos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -21,46 +21,47 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "DockedWidth": 205,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "JsonHelper.cs",
-              "DocumentMoniker": "F:\\UNIVERSIDAD\\5TO SEMESTRE\\TECNOLOGIAS WEB 1\\Galeria_De_Fotos\\Galeria_De_Fotos\\JsonHelper.cs",
-              "RelativeDocumentMoniker": "Galeria_De_Fotos\\JsonHelper.cs",
-              "ToolTip": "F:\\UNIVERSIDAD\\5TO SEMESTRE\\TECNOLOGIAS WEB 1\\Galeria_De_Fotos\\Galeria_De_Fotos\\JsonHelper.cs",
-              "RelativeToolTip": "Galeria_De_Fotos\\JsonHelper.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAEAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "FotosController.cs",
+              "DocumentMoniker": "C:\\Users\\doria\\OneDrive\\Escritorio\\ejemplo tec web\\Galeria_Fotos\\Galeria_De_Fotos\\Controllers\\FotosController.cs",
+              "RelativeDocumentMoniker": "Galeria_De_Fotos\\Controllers\\FotosController.cs",
+              "ToolTip": "C:\\Users\\doria\\OneDrive\\Escritorio\\ejemplo tec web\\Galeria_Fotos\\Galeria_De_Fotos\\Controllers\\FotosController.cs",
+              "RelativeToolTip": "Galeria_De_Fotos\\Controllers\\FotosController.cs",
+              "ViewState": "AgIAAAoBAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-28T14:34:33.459Z",
+              "WhenOpened": "2026-02-28T13:42:18.405Z",
+              "IsPinned": true,
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Fotos.cs",
-              "DocumentMoniker": "F:\\UNIVERSIDAD\\5TO SEMESTRE\\TECNOLOGIAS WEB 1\\Galeria_De_Fotos\\Galeria_De_Fotos\\Models\\Fotos.cs",
-              "RelativeDocumentMoniker": "Galeria_De_Fotos\\Models\\Fotos.cs",
-              "ToolTip": "F:\\UNIVERSIDAD\\5TO SEMESTRE\\TECNOLOGIAS WEB 1\\Galeria_De_Fotos\\Galeria_De_Fotos\\Models\\Fotos.cs",
-              "RelativeToolTip": "Galeria_De_Fotos\\Models\\Fotos.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAEAAAAAAAAAA==",
+              "Title": "TotalRespuesta.cs",
+              "DocumentMoniker": "C:\\Users\\doria\\OneDrive\\Escritorio\\ejemplo tec web\\Galeria_Fotos\\Galeria_De_Fotos\\Models\\TotalRespuesta.cs",
+              "RelativeDocumentMoniker": "Galeria_De_Fotos\\Models\\TotalRespuesta.cs",
+              "ToolTip": "C:\\Users\\doria\\OneDrive\\Escritorio\\ejemplo tec web\\Galeria_Fotos\\Galeria_De_Fotos\\Models\\TotalRespuesta.cs",
+              "RelativeToolTip": "Galeria_De_Fotos\\Models\\TotalRespuesta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-28T14:08:10.23Z",
+              "WhenOpened": "2026-03-01T22:24:37.947Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "FotosController.cs",
-              "DocumentMoniker": "F:\\UNIVERSIDAD\\5TO SEMESTRE\\TECNOLOGIAS WEB 1\\Galeria_De_Fotos\\Galeria_De_Fotos\\Controllers\\FotosController.cs",
-              "RelativeDocumentMoniker": "Galeria_De_Fotos\\Controllers\\FotosController.cs",
-              "ToolTip": "F:\\UNIVERSIDAD\\5TO SEMESTRE\\TECNOLOGIAS WEB 1\\Galeria_De_Fotos\\Galeria_De_Fotos\\Controllers\\FotosController.cs*",
-              "RelativeToolTip": "Galeria_De_Fotos\\Controllers\\FotosController.cs*",
-              "ViewState": "AgIAAFAAAAAAAAAAAAAYwFgAAABwAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Fotos.cs",
+              "DocumentMoniker": "C:\\Users\\doria\\OneDrive\\Escritorio\\ejemplo tec web\\Galeria_Fotos\\Galeria_De_Fotos\\Models\\Fotos.cs",
+              "RelativeDocumentMoniker": "Galeria_De_Fotos\\Models\\Fotos.cs",
+              "ToolTip": "C:\\Users\\doria\\OneDrive\\Escritorio\\ejemplo tec web\\Galeria_Fotos\\Galeria_De_Fotos\\Models\\Fotos.cs",
+              "RelativeToolTip": "Galeria_De_Fotos\\Models\\Fotos.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA5wAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-28T13:42:18.405Z",
+              "WhenOpened": "2026-03-01T22:24:13.399Z",
               "EditorCaption": ""
             }
           ]

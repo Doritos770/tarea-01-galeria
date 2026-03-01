@@ -27,3 +27,33 @@ F:\UNIVERSIDAD\5TO SEMESTRE\TECNOLOGIAS WEB 1\Galeria_De_Fotos\Galeria_De_Fotos\
 F:\UNIVERSIDAD\5TO SEMESTRE\TECNOLOGIAS WEB 1\Galeria_De_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\Galeria_De_Fotos.pdb
 F:\UNIVERSIDAD\5TO SEMESTRE\TECNOLOGIAS WEB 1\Galeria_De_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\Galeria_De_Fotos.genruntimeconfig.cache
 F:\UNIVERSIDAD\5TO SEMESTRE\TECNOLOGIAS WEB 1\Galeria_De_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\ref\Galeria_De_Fotos.dll
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\bin\Debug\net10.0\appsettings.json
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\bin\Debug\net10.0\Galeria_De_Fotos.staticwebassets.endpoints.json
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\bin\Debug\net10.0\Galeria_De_Fotos.exe
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\bin\Debug\net10.0\Galeria_De_Fotos.deps.json
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\bin\Debug\net10.0\Galeria_De_Fotos.runtimeconfig.json
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\bin\Debug\net10.0\Galeria_De_Fotos.dll
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\bin\Debug\net10.0\Galeria_De_Fotos.pdb
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\Galeria_De_Fotos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\Galeria_De_Fotos.AssemblyInfoInputs.cache
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\Galeria_De_Fotos.AssemblyInfo.cs
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\Galeria_De_Fotos.csproj.CoreCompileInputs.cache
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\Galeria_De_Fotos.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\Galeria_De_Fotos.sourcelink.json
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\scopedcss\bundle\Galeria_De_Fotos.styles.css
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\Galeria_De_Fotos.dll
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\refint\Galeria_De_Fotos.dll
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\Galeria_De_Fotos.pdb
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\Galeria_De_Fotos.genruntimeconfig.cache
+C:\Users\doria\OneDrive\Escritorio\ejemplo tec web\Galeria_Fotos\Galeria_De_Fotos\obj\Debug\net10.0\ref\Galeria_De_Fotos.dll

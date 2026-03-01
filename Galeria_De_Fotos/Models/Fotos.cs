@@ -10,11 +10,6 @@
         public string Miniatura { get; set; }
         public string Tamanio { get; set; }
     }
-    public class TotalRespuesta
-    {
-        public int AlbumId { get; set; }
-        public int TotalFotos { get; set; }
-        public List<Fotos> Fotos { get; set; }
-    }
+
     
 }

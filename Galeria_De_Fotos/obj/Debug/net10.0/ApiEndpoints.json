@@ -43,6 +43,32 @@
   },
   {
     "ContainingType": "Galeria_De_Fotos.Controllers.FotosController",
+    "Method": "GetResumenAlbum",
+    "RelativePath": "api/Fotos/album/{albumId}/resumen",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "albumId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Galeria_De_Fotos.Models.ResumenAlbumResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Galeria_De_Fotos.Controllers.FotosController",
     "Method": "GetFotoAleatoria",
     "RelativePath": "api/Fotos/aleatoria",
     "HttpMethod": "GET",
@@ -50,6 +76,32 @@
     "Order": 0,
     "Parameters": [],
     "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Galeria_De_Fotos.Controllers.FotosController",
+    "Method": "GetBuscarFotos",
+    "RelativePath": "api/Fotos/buscar/{palabra}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "palabra",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Galeria_De_Fotos.Models.BusquedaResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
   },
   {
     "ContainingType": "Galeria_De_Fotos.Controllers.WeatherForecastController",
